@@ -1,6 +1,6 @@
-# AmBinaryEditor
+# mern-realtime
 
 AndroidManifest Binary Editor
 
-http://secauo.com/AmBinaryEditor.html
+http://secauo.com/mern-realtime.html
 
