@@ -1,4 +1,4 @@
-# trade
+# WorkTimeCalculator
 
 AndroidManifest Binary Editor
 
